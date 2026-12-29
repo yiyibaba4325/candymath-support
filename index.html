@@ -1,86 +1,399 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>隐私政策 · 糖果算术屋 (CandyMath)</title>
+  <title>CandyMath — Support & Privacy Policy</title>
   <style>
+    :root {
+      --pink: #FF6FA8;
+      --pink-deep: #E04F8B;
+      --purple: #9B72FF;
+      --ink: #4A3556;
+      --muted: #7F678E;
+      --border: #FFD6EA;
+    }
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 32px 20px 60px;
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
-      background: linear-gradient(160deg, #FFF3F8, #F8EEFF 55%, #EEF6FF);
-      color: #4A3556;
-      line-height: 1.75;
+      padding: 28px 18px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Hiragino Sans", "Apple SD Gothic Neo", "PingFang SC", sans-serif;
+      background: linear-gradient(155deg, #FFF3F8 0%, #F9EEFF 52%, #EDF6FF 100%);
+      color: var(--ink);
+      line-height: 1.72;
     }
-    .card {
-      max-width: 720px;
+    .wrap {
+      max-width: 760px;
       margin: 0 auto;
-      background: rgba(255, 255, 255, 0.96);
-      border: 2px solid #FFD6EA;
-      border-radius: 28px;
-      padding: 32px 28px;
-      box-shadow: 0 12px 30px rgba(240, 178, 211, 0.22);
     }
-    h1 {
-      margin-top: 0;
-      font-size: 28px;
-      color: #E04F8B;
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 18px;
     }
-    h2 {
-      margin-top: 26px;
-      font-size: 18px;
-      color: #6B4E84;
-    }
-    .badge {
-      display: inline-block;
-      background: #FFE8F2;
-      color: #E04F8B;
-      padding: 4px 12px;
+    .lang-btn {
+      border: 1.5px solid var(--border);
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--ink);
       border-radius: 999px;
+      padding: 6px 13px;
       font-size: 13px;
       font-weight: 700;
-      margin-bottom: 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
     }
-    hr {
-      border: none;
-      border-top: 1.5px solid #FFE2F0;
-      margin: 28px 0;
+    .lang-btn.active {
+      background: linear-gradient(180deg, #FF94C2, #FF69A8);
+      color: #fff;
+      border-color: #FF69A8;
+      box-shadow: 0 4px 12px rgba(255, 105, 168, 0.3);
     }
-    a { color: #E04F8B; }
+    .card {
+      background: rgba(255, 255, 255, 0.96);
+      border: 2px solid var(--border);
+      border-radius: 30px;
+      padding: 32px 26px;
+      box-shadow: 0 14px 32px rgba(240, 178, 211, 0.24);
+    }
+    .hero {
+      text-align: center;
+      padding-bottom: 22px;
+      border-bottom: 1.5px solid #FFE4F1;
+      margin-bottom: 24px;
+    }
+    .pill {
+      display: inline-block;
+      background: #FFE8F2;
+      color: var(--pink-deep);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 4px 0 8px;
+      font-size: 32px;
+      font-weight: 900;
+      background: linear-gradient(90deg, #FF5C9E, #9B72FF);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .tagline {
+      margin: 0 auto 18px;
+      max-width: 560px;
+      color: var(--muted);
+      font-size: 15.5px;
+      font-weight: 600;
+    }
+    .cta {
+      display: inline-block;
+      text-decoration: none;
+      background: linear-gradient(180deg, #FF94C2, #FF69A8);
+      color: #fff;
+      font-weight: 800;
+      font-size: 15px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      box-shadow: 0 6px 0 #DF4C8A, 0 10px 20px rgba(223, 76, 138, 0.25);
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 19px;
+      color: var(--pink-deep);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    .box {
+      background: #FFF7FB;
+      border: 1.5px solid #FFD6EB;
+      border-radius: 18px;
+      padding: 16px 18px;
+      margin: 12px 0;
+    }
+    a.mail { color: var(--pink-deep); font-weight: 700; }
+    footer {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 13px;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
-  <div class="card">
-    <div class="badge">🍓 糖果算术屋 · CandyMath</div>
-    <h1>隐私政策 / Privacy Policy</h1>
-    <p><strong>生效日期 / Effective Date：</strong>2026-12-25</p>
+  <div class="wrap">
+    <nav class="lang-bar" id="lang-bar" aria-label="Language"></nav>
 
-    <h2>一、我们不收集任何个人数据</h2>
-    <p>《糖果算术屋》（CandyMath）是一款专为儿童与亲子算术启蒙设计的纯本地离线教育应用。我们高度重视用户及儿童的隐私保护：</p>
-    <ul>
-      <li><strong>零数据收集</strong>：本应用不会收集、存储、上传或共享您的任何个人信息、设备标识符、位置信息、通讯录或使用行为数据。</li>
-      <li><strong>无需联网与注册</strong>：本应用完全离线运行，不需要创建账号或登录。</li>
-      <li><strong>无广告与第三方追踪</strong>：本应用不包含任何第三方广告 SDK、统计分析 SDK 或外部追踪服务。</li>
-      <li><strong>本地进度存储</strong>：您的星星数量、关卡最高成绩、甜点贴纸收集记录及音效开关设置，仅通过 iOS 系统 <code>UserDefaults</code> 保存在您自己的设备本地，卸载应用后将随之清除。</li>
-    </ul>
+    <main class="card">
+      <section class="hero">
+        <div class="pill" id="t-pill"></div>
+        <h1 id="t-title"></h1>
+        <p class="tagline" id="t-tagline"></p>
+        <a id="t-cta" class="cta" href="https://apps.apple.com/us/app/id6852154622" target="_blank" rel="noopener"></a>
+      </section>
 
-    <h2>二、儿童隐私保护</h2>
-    <p>本应用不向任何年龄段（包括 13 周岁以下儿童）的用户收集任何个人身份信息，也不包含外部跳转广告或社交聊天功能。</p>
+      <h2 id="t-priv-h"></h2>
+      <p id="t-priv-intro"></p>
+      <ul id="t-priv-list"></ul>
 
-    <h2>三、联系我们</h2>
-    <p>如您对本隐私政策有任何疑问，请通过电子邮件联系开发者：<a href="mailto:liu13626199806@163.com">liu13626199806@163.com</a>。</p>
+      <h2 id="t-faq-h"></h2>
+      <div class="box" id="t-faq-box"></div>
 
-    <hr />
+      <h2 id="t-contact-h"></h2>
+      <p><span id="t-contact-p"></span> <a class="mail" href="mailto:liu13626199806@163.com">liu13626199806@163.com</a></p>
+    </main>
 
-    <h2>Privacy Policy (English)</h2>
-    <p><strong>CandyMath (糖果算术屋)</strong> is an offline educational math app designed for kids and families. We respect your privacy:</p>
-    <ul>
-      <li><strong>No Data Collection</strong>: We do not collect, transmit, store, or share any personal data, analytics, device identifiers, or location information.</li>
-      <li><strong>No Ads or Third-Party SDKs</strong>: The app contains zero advertisements, zero tracking SDKs, and requires no account registration.</li>
-      <li><strong>Local Storage Only</strong>: Learning progress (stars, best scores, unlocked stickers, and sound preference) is stored exclusively on your device via standard iOS <code>UserDefaults</code>.</li>
-      <li><strong>Contact</strong>: For any privacy inquiries, please email <a href="mailto:liu13626199806@163.com">liu13626199806@163.com</a>.</li>
-    </ul>
+    <footer>© 2026 Liu Feng · CandyMath</footer>
   </div>
+
+  <script>
+    const DATA = {
+      en: {
+        label: "English",
+        store: "us",
+        docTitle: "CandyMath — Support & Privacy Policy",
+        pill: "🍓 One-Time Purchase · Zero Ads · 100% Offline",
+        title: "CandyMath",
+        tagline: "A kawaii mental math app for kids ages 4–10. Practice addition & subtraction (10 / 20 / 100) and 9×9 times tables with Mochi Bunny.",
+        cta: "Download on the App Store ($0.99)",
+        privH: "Privacy Policy",
+        privIntro: "Effective Date: December 25, 2026. CandyMath is designed for children and families with strict privacy protection:",
+        privList: [
+          "<strong>Zero Data Collection</strong>: We do not collect, store, transmit, or share any personal data, analytics, device IDs, or location information.",
+          "<strong>No Ads or Third-Party SDKs</strong>: CandyMath contains zero advertisements, zero tracking SDKs, and requires no account login.",
+          "<strong>Local Storage Only</strong>: Learning progress (stars, best scores, unlocked stickers, and sound setting) is saved strictly on your device via standard iOS UserDefaults.",
+          "<strong>Children's Privacy</strong>: Fully compliant with children's privacy expectations—no external ad links, no chat, and no user-generated content."
+        ],
+        faqH: "Support & FAQ",
+        faq: [
+          ["Why is there no sound?", "Make sure the top-right speaker icon (🔊) is turned on and your iPhone media volume is raised."],
+          ["Are there any ads or subscriptions?", "No. CandyMath is a one-time $0.99 purchase with all 4 levels and 12 stickers unlocked forever."],
+          ["How do visual hints work?", "Tap the lightbulb icon (💡) during any question to see candy counting, Make-10/Break-10 tips, or blueberry multiplication grids."]
+        ],
+        contactH: "Contact Developer",
+        contactP: "Questions or feedback? Email us anytime at"
+      },
+      ja: {
+        label: "日本語",
+        store: "jp",
+        docTitle: "キャンディ算数 — サポート＆プライバシーポリシー",
+        pill: "🍓 買い切り · 広告なし · 完全オフライン",
+        title: "キャンディ算数",
+        tagline: "うさぎのモチと楽しく学ぶ子ども向け算数アプリ。10・20・100までのたし算ひき算とかけ算九九を収録。",
+        cta: "App Store でダウンロード",
+        privH: "プライバシーポリシー",
+        privIntro: "発効日：2026年12月25日。「キャンディ算数」は保護者とお子様が安心して使えるようプライバシーを最優先に設計されています：",
+        privList: [
+          "<strong>個人情報の一切の非収集</strong>：氏名、端末識別子、位置情報、利用履歴などのデータを収集・送信・共有しません。",
+          "<strong>広告・外部SDKなし</strong>：広告、トラッキングSDK、アカウント登録は一切ありません。",
+          "<strong>端末内保存のみ</strong>：星の数、最高スコア、シール帳、音量設定はすべてお使いのiPhone内（UserDefaults）にのみ保存されます。"
+        ],
+        faqH: "よくある質問（サポート）",
+        faq: [
+          ["音が出ない場合は？", "画面右上のスピーカーアイコン（🔊）がオンになっていることと、iPhoneの音量が上がっていることをご確認ください。"],
+          ["広告や追加課金はありますか？", "いいえ。一度の購入ですべてのコースと12種類のシールをずっとオフラインで遊べます。"],
+          ["ヒント機能の使い方は？", "問題画面の電球アイコン（💡）をタップすると、数え方・10をつくるコツ・九九の配列ヒントが表示されます。"]
+        ],
+        contactH: "お問い合わせ",
+        contactP: "ご質問やご要望はメールにてご連絡ください："
+      },
+      ko: {
+        label: "한국어",
+        store: "kr",
+        docTitle: "캔디 산수 — 지원 및 개인정보 처리방침",
+        pill: "🍓 일회성 구매 · 광고 없음 · 100% 오프라인",
+        title: "캔디 산수",
+        tagline: "모찌 토끼와 함께 배우는 귀여운 어린이 암산 앱. 10·20·100 이하 덧셈·뺄셈과 구구단을 한 번에!",
+        cta: "App Store에서 다운로드",
+        privH: "개인정보 처리방침",
+        privIntro: "시행일: 2026년 12월 25일. 캔디 산수는 어린이와 가족의 개인정보를 철저히 보호합니다:",
+        privList: [
+          "<strong>개인정보 수집 없음</strong>: 어떠한 개인정보, 기기 식별자, 위치 정보 또는 분석 데이터도 수집·전송·공유하지 않습니다.",
+          "<strong>광고 및 서드파티 SDK 없음</strong>: 광고, 추적 도구, 회원가입이 전혀 없습니다.",
+          "<strong>기기 내 로컬 저장</strong>: 별 개수, 최고 기록, 스티커, 소리 설정은 오직 사용자의 기기(iOS UserDefaults)에만 저장됩니다."
+        ],
+        faqH: "자주 묻는 질문",
+        faq: [
+          ["소리가 나지 않아요.", "오른쪽 상단 스피커 아이콘(🔊)이 켜져 있는지와 아이폰 미디어 볼륨을 확인해 주세요."],
+          ["광고나 정기 구독이 있나요?", "아니요. 한 번의 구매로 4개 코스 모두 광고 없이 영구적으로 이용할 수 있습니다."]
+        ],
+        contactH: "개발자 문의",
+        contactP: "문의 사항이나 의견이 있으시면 이메일로 연락해 주세요:"
+      },
+      "zh-Hans": {
+        label: "简体中文",
+        store: "us",
+        docTitle: "糖果算术屋 — 技术支持与隐私政策",
+        pill: "🍓 一次性买断 · 零广告 · 100% 离线",
+        title: "糖果算术屋",
+        tagline: "专为 4～10 岁儿童打造的卡哇伊算术启蒙 App，涵盖 10/20/100 以内加减法与九九乘法小火车。",
+        cta: "前往 App Store 下载",
+        privH: "隐私政策",
+        privIntro: "生效日期：2026 年 12 月 25 日。《糖果算术屋》高度重视儿童与家庭隐私保护：",
+        privList: [
+          "<strong>零数据收集</strong>：本应用不会收集、存储、上传或共享您的任何个人信息、设备标识符或位置数据。",
+          "<strong>无广告与第三方追踪</strong>：不包含任何广告 SDK、统计 SDK，也无需注册登录。",
+          "<strong>纯本地存储</strong>：星星数量、最高成绩、甜点贴纸册和音效开关仅通过 iOS UserDefaults 保存在您的设备本地。"
+        ],
+        faqH: "常见问题与支持",
+        faq: [
+          ["为什么没有声音？", "请确认右上角喇叭图标为开启状态（🔊），并调大 iPhone 媒体音量。"],
+          ["有广告或订阅收费吗？", "没有。本应用为一次性买断，4 个关卡与 12 张贴纸全部解锁，无任何后续收费。"],
+          ["如何查看口算提示？", "答题时点击右上角小灯泡（💡），即可查看糖果数数、凑十/破十法或蓝莓乘法排阵提示。"]
+        ],
+        contactH: "联系开发者",
+        contactP: "如有任何问题或建议，欢迎发送邮件至："
+      },
+      "zh-Hant": {
+        label: "繁體中文",
+        store: "tw",
+        docTitle: "糖果算術屋 — 技術支援與隱私權政策",
+        pill: "🍓 一次性買斷 · 零廣告 · 100% 離線",
+        title: "糖果算術屋",
+        tagline: "專為 4～10 歲兒童打造的卡哇伊算術啟蒙 App，涵蓋 10/20/100 以內加減法與九九乘法小火車。",
+        cta: "前往 App Store 下載",
+        privH: "隱私權政策",
+        privIntro: "生效日期：2026 年 12 月 25 日。《糖果算術屋》高度重視兒童與家庭隱私保護：",
+        privList: [
+          "<strong>零資料收集</strong>：本應用程式不會收集、儲存、上傳或分享您的任何個人資訊、裝置識別碼或位置資料。",
+          "<strong>無廣告與第三方追蹤</strong>：不包含任何廣告 SDK、統計 SDK，也無需註冊登入。",
+          "<strong>純本機儲存</strong>：星星數量、最高成績、甜點貼紙冊與音效開關僅透過 iOS UserDefaults 儲存在您的裝置本機。"
+        ],
+        faqH: "常見問題與支援",
+        faq: [
+          ["為什麼沒有聲音？", "請確認右上角喇叭圖示為開啟狀態（🔊），並調大 iPhone 媒體音量。"],
+          ["有廣告或訂閱收費嗎？", "沒有。本應用程式為一次性買斷，4 個關卡與 12 張貼紙全部解鎖，無任何後續收費。"]
+        ],
+        contactH: "聯絡開發者",
+        contactP: "如有任何問題或建議，歡迎寄信至："
+      },
+      de: {
+        label: "Deutsch",
+        store: "de",
+        docTitle: "CandyMath — Support & Datenschutz",
+        pill: "🍓 Einmaliger Kauf · Werbefrei · 100 % Offline",
+        title: "CandyMath",
+        tagline: "Die liebevolle Mathe-App für Kinder (4–10 Jahre): Plus & Minus bis 10, 20, 100 und das kleine Einmaleins.",
+        cta: "Im App Store laden",
+        privH: "Datenschutzerklärung",
+        privIntro: "Stand: 25. Dezember 2026. CandyMath schützt die Privatsphäre von Kindern und Familien:",
+        privList: [
+          "<strong>Keine Datenerhebung</strong>: Wir erfassen, speichern oder teilen keinerlei personenbezogene Daten, Analysen oder Standortdaten.",
+          "<strong>Keine Werbung oder Drittanbieter-SDKs</strong>: Keine Werbung, kein Tracking, keine Registrierung erforderlich.",
+          "<strong>Nur lokale Speicherung</strong>: Fortschritt, Sterne und Sticker werden ausschließlich lokal über iOS UserDefaults gespeichert."
+        ],
+        faqH: "Support & Häufige Fragen",
+        faq: [
+          ["Kein Ton hörbar?", "Prüfen Sie das Lautsprecher-Symbol (🔊) oben rechts und erhöhen Sie die Medienlautstärke Ihres iPhones."],
+          ["Gibt es Abos oder Werbung?", "Nein. Einmaliger Kauf ohne Werbung und ohne In-App-Käufe."]
+        ],
+        contactH: "Kontakt",
+        contactP: "Bei Fragen schreiben Sie uns gerne an"
+      },
+      fr: {
+        label: "Français",
+        store: "fr",
+        docTitle: "CandyMath — Assistance et Confidentialité",
+        pill: "🍓 Achat unique · Sans pub · 100 % Hors ligne",
+        title: "CandyMath",
+        tagline: "Application de calcul mental toute douce pour les enfants (4–10 ans) : additions, soustractions (10/20/100) et tables de multiplication.",
+        cta: "Télécharger sur l'App Store",
+        privH: "Politique de confidentialité",
+        privIntro: "Date d'effet : 25 décembre 2026. CandyMath respecte strictement la vie privée des enfants :",
+        privList: [
+          "<strong>Aucune donnée collectée</strong> : nous ne collectons, ne transmettons ni ne partageons aucune donnée personnelle ou analytique.",
+          "<strong>Zéro publicité et zéro SDK tiers</strong> : aucune pub, aucun suivi et aucun compte requis.",
+          "<strong>Stockage local uniquement</strong> : les étoiles, scores et stickers sont enregistrés uniquement sur votre appareil (iOS UserDefaults)."
+        ],
+        faqH: "Assistance & FAQ",
+        faq: [
+          ["Pas de son ?", "Vérifiez que l'icône haut-parleur (🔊) en haut à droite est activée et augmentez le volume multimédia."],
+          ["Y a-t-il des abonnements ?", "Non, achat unique sans publicité ni achat intégré."]
+        ],
+        contactH: "Contact",
+        contactP: "Pour toute question, écrivez-nous à"
+      },
+      es: {
+        label: "Español",
+        store: "es",
+        docTitle: "CandyMath — Soporte y Privacidad",
+        pill: "🍓 Pago único · Sin anuncios · 100 % Sin conexión",
+        title: "CandyMath",
+        tagline: "App dulce de cálculo mental para niños de 4 a 10 años: sumas y restas (10/20/100) y tablas de multiplicar del 2 al 9.",
+        cta: "Descargar en el App Store",
+        privH: "Política de privacidad",
+        privIntro: "Fecha de vigencia: 25 de diciembre de 2026. CandyMath protege la privacidad de niños y familias:",
+        privList: [
+          "<strong>Cero recopilación de datos</strong>: no recopilamos, almacenamos ni compartimos ningún dato personal ni analítico.",
+          "<strong>Sin anuncios ni SDK de terceros</strong>: sin publicidad, sin rastreo y sin necesidad de crear cuenta.",
+          "<strong>Solo almacenamiento local</strong>: estrellas, puntuaciones y stickers se guardan únicamente en tu dispositivo (iOS UserDefaults)."
+        ],
+        faqH: "Soporte y Preguntas frecuentes",
+        faq: [
+          ["¿No se escucha el sonido?", "Comprueba que el icono de altavoz (🔊) esté activado y sube el volumen multimedia de tu iPhone."],
+          ["¿Tiene suscripciones o anuncios?", "No. Pago único sin anuncios y sin compras integradas."]
+        ],
+        contactH: "Contacto",
+        contactP: "¿Preguntas o sugerencias? Escríbenos a"
+      }
+    };
+
+    function detectLang() {
+      const p = new URLSearchParams(location.search).get("lang");
+      if (p && DATA[p]) return p;
+      const nav = (navigator.language || "en").toLowerCase();
+      if (nav.startsWith("ja")) return "ja";
+      if (nav.startsWith("ko")) return "ko";
+      if (nav.startsWith("de")) return "de";
+      if (nav.startsWith("fr")) return "fr";
+      if (nav.startsWith("es")) return "es";
+      if (nav.startsWith("zh")) {
+        return (nav.includes("tw") || nav.includes("hk") || nav.includes("hant")) ? "zh-Hant" : "zh-Hans";
+      }
+      return "en";
+    }
+
+    function render(code) {
+      const d = DATA[code] || DATA.en;
+      document.documentElement.lang = code;
+      document.title = d.docTitle;
+      document.getElementById("t-pill").textContent = d.pill;
+      document.getElementById("t-title").textContent = d.title;
+      document.getElementById("t-tagline").textContent = d.tagline;
+      const cta = document.getElementById("t-cta");
+      cta.textContent = d.cta;
+      cta.href = `https://apps.apple.com/${d.store}/app/id6852154622`;
+      document.getElementById("t-priv-h").textContent = d.privH;
+      document.getElementById("t-priv-intro").textContent = d.privIntro;
+      document.getElementById("t-priv-list").innerHTML = d.privList.map(li => `<li>${li}</li>`).join("");
+      document.getElementById("t-faq-h").textContent = d.faqH;
+      document.getElementById("t-faq-box").innerHTML = d.faq.map(([q, a]) => `<p><strong>${q}</strong><br/>${a}</p>`).join("");
+      document.getElementById("t-contact-h").textContent = d.contactH;
+      document.getElementById("t-contact-p").textContent = d.contactP;
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.code === code);
+      });
+    }
+
+    const bar = document.getElementById("lang-bar");
+    Object.entries(DATA).forEach(([code, d]) => {
+      const btn = document.createElement("button");
+      btn.className = "lang-btn";
+      btn.type = "button";
+      btn.dataset.code = code;
+      btn.textContent = d.label;
+      btn.onclick = () => render(code);
+      bar.appendChild(btn);
+    });
+
+    render(detectLang());
+  </script>
 </body>
 </html>
